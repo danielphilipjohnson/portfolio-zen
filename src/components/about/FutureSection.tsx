@@ -10,12 +10,12 @@ const SECTION_STYLES = {
 };
 
 export const FutureSection = () => (
-	<section className="py-8 bg-[var(--color-stone-100)]">
+	<section className="py-16 bg-[var(--color-stone-100)]">
 		<Container className="max-w-4xl">
-			<SectionHeader icon="💚" title="The Future" />
+			<SectionHeader icon="💚" title="What&apos;s Next" />
 			<div className="mb-12">
 				<Text as="h3" variant="h4" className={SECTION_STYLES.subtitle}>
-					Ways to support my journey, values and mission
+					Where I&apos;m heading — and how you can be part of it
 				</Text>
 				<SupportGrid />
 			</div>
