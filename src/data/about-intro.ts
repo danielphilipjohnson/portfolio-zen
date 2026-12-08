@@ -4,10 +4,10 @@ import { AboutInfoItem } from "@/types/about-intro";
 export const ABOUT_INFO: AboutInfoItem[] = [
 	{ emoji: '😄', label: 'Pronouns', value: 'Him, he, they' },
 	{ emoji: '📌', label: 'Location', value: 'Cornwall 🏴󠁧󠁢󠁥󠁮󠁧󠁿' },
+	{ emoji: '💼', label: 'Current Role', value: 'Senior Frontend Engineer & Frontend Architect @ Loan.co.uk' },
 	{ emoji: '🎓', label: 'Education', value: 'BSc Psychology | University of Plymouth 🏫' },
-	{ emoji: '🥼', label: 'Career Shift', value: 'Psychologist turned React developer 🖥️' },
-	{ emoji: '🖥️', label: 'Current Setup', value: 'Kubuntu 20.04 and Manjaro 20.0.3' },
-	{ emoji: '🔭', label: 'Hobby', value: 'In my spare time I build Linux from scratch' },
+	{ emoji: '🖥️', label: 'Current Setup', value: 'Kubuntu / Manjaro, KDE Plasma' },
+	{ emoji: '🔭', label: 'Hobby', value: 'Building systems from scratch, bonsai, and open source' },
 ];
 
 export const SKILL_CATEGORIES: SkillCategory[] = [

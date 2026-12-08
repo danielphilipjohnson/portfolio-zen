@@ -1,22 +1,18 @@
 export const supportItems = [
 	{
-		title: 'Follow Me',
-		content: 'You can encourage me on Twitter, Instagram and LinkedIn. Tell me what you need to know about web-development I would love to write about it and help by making learning material. I want to create content in the forms of blogs, posts and YouTube.'
+		title: 'Speaking & talks',
+		content: 'I\'m a LendWithCare Speaker Ambassador, giving talks to Rotary clubs, schools, and church groups about microfinance — and building toward technical talks at meetups and conferences. Invite me to speak and I\'ll bring the mic.'
 	},
 	{
-		title: 'Share My Work',
-		content: 'Share, share and share again! If you enjoy my content, please share it with friends and family. Comment and give me valuable feedback! I want my projects to be of high quality.'
+		title: 'Mentoring',
+		content: 'I mentor engineers at every level, from graduates shipping their first work to senior devs stepping into leadership. If you\'re on that path and want someone in your corner, reach out.'
 	},
 	{
-		title: 'Learn Together',
-		content: 'Learn React or Vue.js. These are areas I specialise in so can answer your questions and possibly help collaborate.'
+		title: 'Writing & open source',
+		content: 'I write about frontend architecture, AI systems, and engineering craft on this site, and keep my code open on GitHub. I\'m learning Japanese and Spanish so I can make educational content accessible beyond the English-speaking bubble — if you want to help translate, I\'d love the collaboration.'
 	},
 	{
-		title: 'Contribute',
-		content: 'Also, come join me on some GitHub projects and practice with me! Find an issue with my tutorial GitHub source let me know! Make a pull request and show off your skills.'
-	},
-	{
-		title: 'Build Together',
-		content: 'I&apos;m always building experimental frontend projects—hydration demos, rendering comparisons, and custom frameworks. If you&apos;re passionate about pushing frontend limits, let&apos;s explore something together!'
+		title: 'Micro-lending & trees',
+		content: 'Outside of work I fund micro-loans through Kiva and LendWithCare, and volunteer with Forest for Cornwall\'s community tree nurseries growing trees from seed. Small inputs, outsized impact — if you want to join either, let me know.'
 	}
 ];

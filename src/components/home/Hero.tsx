@@ -50,7 +50,7 @@ const Hero = () => {
 								weight="light"
 								className="text-[color:var(--color-stone-800)]"
 							>
-								Senior Frontend Engineer @ <span className="text-[color:var(--color-moss-600)]">Loan.co.uk</span>
+								Senior Frontend Engineer & Frontend Architect @ <span className="text-[color:var(--color-moss-600)]">Loan.co.uk</span>
 							</Text>
 						</div>
 
@@ -60,7 +60,7 @@ const Hero = () => {
 							weight="extralight"
 							className="mb-6 tracking-wide text-[color:var(--color-moss-700)]"
 						>
-							I turn frontend complexity into fast, reliable systems that users trust.
+							Frontend architecture, performance, and engineering quality for high-trust products.
 						</Text>
 
 						<Text
@@ -68,7 +68,7 @@ const Hero = () => {
 							weight="light"
 							className="max-w-lg mb-8 text-[color:var(--color-stone-800)]"
 						>
-							At Loan.co.uk I migrated a legacy React app to Next.js App Router, built a deterministic task engine for mortgage journeys, and shipped an AI-powered chat with streaming — cutting load times by 45% and reducing security vulnerabilities from 400+ to 12.
+							Based in Cornwall, UK, I specialise in turning frontend complexity into clear, maintainable systems. With 7+ years across fintech, SaaS, and e-commerce — most recently at Loan.co.uk, where I cut load times by 45% and reduced security vulnerabilities from 400+ to 12.
 						</Text>
 
 						<div className="grid grid-cols-2 gap-4 mb-8 sm:grid-cols-4">

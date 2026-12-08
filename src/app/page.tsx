@@ -14,7 +14,9 @@ export async function generateMetadata(): Promise<Metadata> {
 	}
 
 	return {
-		title: seoData.title,
+		title: {
+			absolute: seoData.title,
+		},
 		description: seoData.description,
 		keywords: seoData.keywords,
 		openGraph: seoData.openGraph ? {
