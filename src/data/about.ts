@@ -2,7 +2,7 @@ import { AboutProps } from "@/types/about";
 
 export const defaultAboutProps: AboutProps = {
 	title: "About Me",
-	summary: "Senior Frontend Engineer with 5+ years of experience building and improving complex applications across mortgage lending, fintech, e-commerce, and SaaS.",
+	summary: "Senior Frontend Engineer with 7+ years of experience building and improving complex applications across mortgage lending, fintech, e-commerce, and SaaS.",
 	details: [
 		"I focus on frontend architecture, developer experience, performance, accessibility, and maintainability — especially in systems where product complexity, reliability, and user trust matter.",
 		"A lot of my work involves stepping into frontend systems that are starting to feel strain: unclear data flow, inconsistent patterns, performance bottlenecks, fragile user journeys, or developer workflows that slow teams down.",

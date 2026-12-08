@@ -12,7 +12,7 @@ interface SEOProps {
 	children?: React.ReactNode;
 }
 
-const DEFAULT_TITLE = 'Daniel Philip Johnson | Full-stack Developer';
+const DEFAULT_TITLE = 'Daniel Philip Johnson | Senior Frontend Engineer';
 const DEFAULT_DESCRIPTION = 'Full-stack developer specializing in React, Next.js, and modern web technologies, working remotely from Cornwall.';
 const DEFAULT_KEYWORDS = 'developer, fullstack, frontend, react, nextjs, javascript, typescript, tailwind, web development, Cornwall';
 const DEFAULT_OG_IMAGE = '/images/og/default-og.jpg';

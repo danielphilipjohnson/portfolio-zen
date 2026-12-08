@@ -4,24 +4,40 @@ import Card from '@/components/ui/Card';
 
 const cards = [
 	{
-		title: "Performance architecture",
-		body: "Improved frontend performance by identifying bottlenecks in rendering, loading, and user journeys, then shaping more efficient patterns around data fetching, page structure, and interaction flow.",
-		focus: "Core Web Vitals, rendering performance, loading strategy, frontend architecture.",
+		title: "Next.js migration at scale",
+		metric: "45% faster loads",
+		body: "Migrated a legacy Create React App to Next.js App Router with React Server Components, introducing server/client boundaries, caching rules, and parallel data fetching. Cut application load time by 45% and established a scalable foundation for future features.",
+		focus: "Next.js App Router, RSC, server-first rendering, cache boundaries, bundle analysis, code-splitting.",
 	},
 	{
-		title: "State management and data flow",
-		body: "Worked on complex product flows where unclear state ownership and inconsistent data patterns made features harder to reason about, test, and extend. Introduced clearer frontend boundaries and more predictable data flow to improve reliability and maintainability.",
-		focus: "State management, data fetching, validation, React, TanStack Query, Zod.",
+		title: "Deterministic mortgage task engine",
+		metric: "Predictable state flow",
+		body: "Engineered a Zustand-based task engine unifying multi-source task data — uploads, fact-find, credit checks, document reads, debt consolidation — into a single predictable flow. Improved correctness and reliability for advisors and customers across complex mortgage journeys.",
+		focus: "Zustand, state architecture, multi-source data unification, mortgage lending workflows.",
 	},
 	{
-		title: "Frontend standards and developer experience",
-		body: "Helped move frontend work toward shared conventions, clearer review practices, better documentation, and reusable patterns that made delivery safer and more consistent across teams.",
-		focus: "Developer experience, frontend standards, maintainability, mentoring.",
+		title: "AI-powered customer chat",
+		metric: "Streaming + optimistic UI",
+		body: "Designed and shipped an AI chat interface with real-time streaming, optimistic updates, and state-machine-driven UI flows — delivering a fast, reliable support experience in a regulated fintech environment.",
+		focus: "LLM streaming, optimistic updates, state machines, Socket.IO, fintech UX.",
 	},
 	{
-		title: "High-trust product flows",
-		body: "Built and improved frontend systems for fintech, mortgage lending, and e-commerce products where performance, accessibility, security, and user confidence directly affect the product experience.",
-		focus: "Fintech, regulated workflows, accessibility, secure frontend architecture.",
+		title: "Frontend platform & design system",
+		metric: "75% less UI inconsistency",
+		body: "Built a unified frontend platform: token-driven design system in Storybook (WCAG 2.1 AA), feature-flagging, Zod-powered form engines, analytics middleware, and typed API clients. Reduced UI inconsistency by 75% and increased developer velocity across teams.",
+		focus: "Design tokens, Storybook, WCAG 2.1 AA, Zod, TanStack Query, feature flags, typed API clients.",
+	},
+	{
+		title: "Security & compliance hardening",
+		metric: "400+ → 12 CVEs",
+		body: "Spearheaded frontend security: reduced 400+ CVEs to 12 through dependency governance, audit logging in React/Next.js interaction flows, and enforced security headers across all routes.",
+		focus: "Dependency governance, audit logging, security headers, CVE remediation, regulated environments.",
+	},
+	{
+		title: "Engineering culture & standards",
+		metric: "Safer, faster delivery",
+		body: "Defined coding standards, frontend conventions, architectural guidelines, and documentation practices. Improved review consistency, onboarding speed, and long-term maintainability across the engineering team.",
+		focus: "Frontend standards, code review practices, documentation, mentoring, DX.",
 	},
 ];
 
@@ -42,13 +58,18 @@ const SelectedImpact = () => {
 						weight="light"
 						className="text-stone-700"
 					>
-						Examples of where I&rsquo;ve helped improve complex frontend systems — from performance and data flow to standards, reliability, and developer experience.
+						Concrete outcomes from my time at Loan.co.uk and beyond — each backed by measurable results in performance, security, reliability, and developer experience.
 					</Text>
 				</div>
 
-				<div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+				<div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 					{cards.map((card) => (
 						<Card key={card.title}>
+							<div className="mb-3">
+								<span className="inline-block px-2 py-0.5 text-xs font-medium rounded-sm bg-[color:var(--color-moss-100)] text-[color:var(--color-moss-800)]">
+									{card.metric}
+								</span>
+							</div>
 							<Text
 								as="h3"
 								variant="h5"
@@ -69,7 +90,7 @@ const SelectedImpact = () => {
 								weight="medium"
 								className="text-stone-500"
 							>
-								<strong className="text-stone-700">Focus:</strong> {card.focus}
+								<strong className="text-stone-700">Tech:</strong> {card.focus}
 							</Text>
 						</Card>
 					))}
