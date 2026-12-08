@@ -45,35 +45,35 @@ export interface SEOData {
 export function getPageSEO(pathname: string): SEOData {
 	const pages: Record<SeoPagePath, SEOData> = {
 		'/': {
-			title: 'Daniel Philip Johnson | Full-stack Developer',
-			description: 'Full-stack developer specializing in React, Next.js, and modern web technologies, working remotely from Cornwall.',
-			keywords: ['developer', 'fullstack', 'frontend', 'react', 'nextjs', 'javascript', 'typescript', 'tailwind'], // Keywords should be an array
-			openGraph: { 
-				title: 'Daniel Philip Johnson | Full-stack Developer',
-				description: 'Full-stack developer specializing in React, Next.js, and modern web technologies, working remotely from Cornwall.',
+			title: 'Daniel Philip Johnson | Senior Frontend Engineer',
+			description: 'Senior Frontend Engineer at Loan.co.uk specialising in frontend architecture, performance, and high-trust fintech products. React, Next.js, TypeScript — 45% faster loads, 400+ CVEs reduced to 12.',
+			keywords: ['senior frontend engineer', 'frontend architecture', 'React', 'Next.js', 'TypeScript', 'fintech', 'web performance', 'design systems', 'Loan.co.uk', 'mortgage lending'],
+			openGraph: {
+				title: 'Daniel Philip Johnson | Senior Frontend Engineer',
+				description: 'Senior Frontend Engineer at Loan.co.uk — frontend architecture, performance, and high-trust fintech products. React, Next.js, TypeScript.',
 				images: [{ url: OG_PATH.HOME }],
 				type: 'website',
 				url: `${SITE_URL}`,
 			},
 		},
 		'/about': {
-			title: 'About Daniel Johnson | Full-stack Developer',
-			description: 'Learn more about Daniel Philip Johnson, a full-stack developer with expertise in frontend technologies and a passion for creating elegant user experiences.',
+			title: 'About Daniel Johnson | Senior Frontend Engineer',
+			description: 'Learn more about Daniel Philip Johnson, a senior frontend engineer with expertise in frontend technologies and a passion for creating elegant user experiences.',
 			keywords: ['about Daniel Johnson', 'developer biography', 'software engineer', 'React developer', 'web developer background'],
 			openGraph: {
-				title: 'About Daniel Johnson | Full-stack Developer',
-				description: 'Learn more about Daniel Philip Johnson, a full-stack developer with expertise in frontend technologies and a passion for creating elegant user experiences.',
+				title: 'About Daniel Johnson | Senior Frontend Engineer',
+				description: 'Learn more about Daniel Philip Johnson, a senior frontend engineer with expertise in frontend technologies and a passion for creating elegant user experiences.',
 				images: [{ url: OG_PATH.ABOUT }],
 				type: 'profile',
 				url: `${SITE_URL}/about`,
 			},
 		},
 		'/projects': {
-			title: 'Projects | Daniel Johnson - Full-stack Developer',
+			title: 'Projects | Daniel Johnson - Senior Frontend Engineer',
 			description: 'Explore my portfolio of web development projects using React, Next.js, Node.js, and other modern technologies.',
 			keywords: ['web development projects', 'React applications', 'Next.js website', 'developer portfolio', 'coding projects'],
 			openGraph: {
-				title: 'Projects | Daniel Johnson - Full-stack Developer',
+				title: 'Projects | Daniel Johnson - Senior Frontend Engineer',
 				description: 'Explore my portfolio of web development projects using React, Next.js, Node.js, and other modern technologies.',
 				images: [{ url: OG_PATH.PROJECTS }],
 				type: 'website',
@@ -81,11 +81,11 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/blog': {
-			title: 'Blog | Daniel Johnson - Full-stack Developer',
+			title: 'Blog | Daniel Johnson - Senior Frontend Engineer',
 			description: 'Thoughts, tutorials and insights on frontend development, React, JavaScript, and modern web technologies.',
 			keywords: ['developer blog', 'React tutorials', 'JavaScript tips', 'web development articles', 'coding tutorials'],
 			openGraph: {
-				title: 'Blog | Daniel Johnson - Full-stack Developer',
+				title: 'Blog | Daniel Johnson - Senior Frontend Engineer',
 				description: 'Thoughts, tutorials and insights on frontend development, React, JavaScript, and modern web technologies.',
 				images: [{ url: OG_PATH.BLOG }],
 				type: 'website',
@@ -176,11 +176,11 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/contact': {
-			title: 'Contact | Daniel Johnson - Full-stack Developer',
+			title: 'Contact | Daniel Johnson - Senior Frontend Engineer',
 			description: 'Get in touch with Daniel Philip Johnson for project inquiries, collaborations, or questions about web development.',
 			keywords: ['contact developer', 'hire React developer', 'frontend developer contact', 'web development services'],
 			openGraph: {
-				title: 'Contact | Daniel Johnson - Full-stack Developer',
+				title: 'Contact | Daniel Johnson - Senior Frontend Engineer',
 				description: 'Get in touch with Daniel Philip Johnson for project inquiries, collaborations, or questions about web development.',
 				images: [{ url: OG_PATH.CONTACT }],
 				type: 'website',
@@ -404,11 +404,11 @@ export function getPageSEO(pathname: string): SEOData {
 		},
 		'/social': {
 			title: 'Daniel Philip Johnson | Links',
-			description: 'Connect with Daniel Philip Johnson - Full-stack Developer. GitHub, LinkedIn, Bluesky, Instagram and more.',
-			keywords: ['Daniel Johnson links', 'developer social links', 'GitHub Daniel Johnson', 'LinkedIn Daniel Johnson', 'fullstack developer contact'],
+			description: 'Connect with Daniel Philip Johnson - Senior Frontend Engineer. GitHub, LinkedIn, Bluesky, Instagram and more.',
+			keywords: ['Daniel Johnson links', 'developer social links', 'GitHub Daniel Johnson', 'LinkedIn Daniel Johnson', 'senior frontend engineer contact'],
 			openGraph: {
 				title: 'Daniel Philip Johnson | Links',
-				description: 'Connect with Daniel Philip Johnson - Full-stack Developer.',
+				description: 'Connect with Daniel Philip Johnson - Senior Frontend Engineer.',
 				images: [{ url: OG_PATH.HOME }],
 				type: 'profile',
 				url: `${SITE_URL}/social`,
