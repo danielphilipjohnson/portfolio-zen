@@ -15,19 +15,19 @@ export default function HomePage() {
 		<main>
 			<StructuredData data={homePageJsonLdData} id="homepage-jsonld" />
 			<Hero />
-			<Section bg="muted">
-				<Recommended />
-			</Section>
 			<Section>
 				<SelectedImpact />
 			</Section>
+			<LatestBlogs />
 			<Section bg="muted" overflowHidden>
 				<About />
 			</Section>
 			<Section>
 				<Experience />
 			</Section>
-			<LatestBlogs />
+			<Section bg="muted">
+				<Recommended />
+			</Section>
 			<ContactCard />
 		</main>
 	);

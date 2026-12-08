@@ -65,19 +65,19 @@ const SelectedImpact = () => {
 				<div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 					{cards.map((card) => (
 						<Card key={card.title}>
-							<div className="flex items-start justify-between mb-3">
-								<Text
-									as="h3"
-									variant="h5"
-									weight="medium"
-									className="text-moss-700"
-								>
-									{card.title}
-								</Text>
-								<span className="ml-3 shrink-0 px-2 py-0.5 text-xs font-medium rounded-sm bg-[color:var(--color-moss-100)] text-[color:var(--color-moss-800)]">
+							<div className="mb-3">
+								<span className="inline-block px-2 py-0.5 text-xs font-medium rounded-sm bg-[color:var(--color-moss-100)] text-[color:var(--color-moss-800)]">
 									{card.metric}
 								</span>
 							</div>
+							<Text
+								as="h3"
+								variant="h5"
+								weight="medium"
+								className="mb-3 text-moss-700"
+							>
+								{card.title}
+							</Text>
 							<Text
 								variant="body-sm"
 								weight="light"
