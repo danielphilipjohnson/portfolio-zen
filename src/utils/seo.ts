@@ -57,23 +57,23 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/about': {
-			title: 'About Daniel Johnson | Senior Frontend Engineer',
-			description: 'Learn more about Daniel Philip Johnson, a senior frontend engineer with expertise in frontend technologies and a passion for creating elegant user experiences.',
-			keywords: ['about Daniel Johnson', 'developer biography', 'software engineer', 'React developer', 'web developer background'],
+			title: 'About | Senior Frontend Engineer',
+			description: 'Senior Frontend Engineer at Loan.co.uk with 7+ years building frontend architecture, performance systems, and high-trust fintech products. React, Next.js, TypeScript — 45% faster loads, 400+ CVEs reduced to 12.',
+			keywords: ['Daniel Philip Johnson', 'senior frontend engineer', 'Loan.co.uk', 'frontend architecture', 'React developer', 'fintech', 'web performance', 'Cornwall'],
 			openGraph: {
-				title: 'About Daniel Johnson | Senior Frontend Engineer',
-				description: 'Learn more about Daniel Philip Johnson, a senior frontend engineer with expertise in frontend technologies and a passion for creating elegant user experiences.',
+				title: 'About Senior Frontend Engineer',
+				description: 'Senior Frontend Engineer at Loan.co.uk with 7+ years building frontend architecture and high-trust fintech products. React, Next.js, TypeScript.',
 				images: [{ url: OG_PATH.ABOUT }],
 				type: 'profile',
 				url: `${SITE_URL}/about`,
 			},
 		},
 		'/projects': {
-			title: 'Projects | Daniel Johnson - Senior Frontend Engineer',
+			title: 'Projects',
 			description: 'Explore my portfolio of web development projects using React, Next.js, Node.js, and other modern technologies.',
 			keywords: ['web development projects', 'React applications', 'Next.js website', 'developer portfolio', 'coding projects'],
 			openGraph: {
-				title: 'Projects | Daniel Johnson - Senior Frontend Engineer',
+				title: 'Projects',
 				description: 'Explore my portfolio of web development projects using React, Next.js, Node.js, and other modern technologies.',
 				images: [{ url: OG_PATH.PROJECTS }],
 				type: 'website',
@@ -81,11 +81,11 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/blog': {
-			title: 'Blog | Daniel Johnson - Senior Frontend Engineer',
+			title: 'Blog',
 			description: 'Thoughts, tutorials and insights on frontend development, React, JavaScript, and modern web technologies.',
 			keywords: ['developer blog', 'React tutorials', 'JavaScript tips', 'web development articles', 'coding tutorials'],
 			openGraph: {
-				title: 'Blog | Daniel Johnson - Senior Frontend Engineer',
+				title: 'Blog',
 				description: 'Thoughts, tutorials and insights on frontend development, React, JavaScript, and modern web technologies.',
 				images: [{ url: OG_PATH.BLOG }],
 				type: 'website',
@@ -93,7 +93,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/blog/tag/fintech': {
-			title: 'Fintech | Daniel Johnson',
+			title: 'Fintech',
 			description: 'Fintech frontend engineering: customer application journeys, internal dashboards, web performance, data freshness, caching strategies, and architecture trade-offs in regulated financial products.',
 			keywords: [
 				'fintech frontend',
@@ -114,7 +114,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/blog/tag/engineering-principles': {
-			title: 'Engineering Principles | Daniel Johnson',
+			title: 'Engineering Principles',
 			description: 'Engineering principles for production software: performance architecture, system design trade-offs, and engineering judgement.',
 			keywords: [
 				'engineering principles',
@@ -133,7 +133,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/blog/tag/frontend-architecture': {
-			title: 'Frontend Architecture | Daniel Johnson',
+			title: 'Frontend Architecture',
 			description: 'Frontend system design, React architecture, performance architecture, state management, and architectural patterns for production frontend applications.',
 			keywords: [
 				'frontend architecture',
@@ -156,7 +156,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/blog/tag/web-performance': {
-			title: 'Web Performance | Daniel Johnson',
+			title: 'Web Performance',
 			description: 'Frontend performance engineering: elimination, efficiency, and scheduling. Articles on making systems faster and understanding user-facing work.',
 			keywords: [
 				'web performance',
@@ -176,18 +176,18 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/contact': {
-			title: 'Contact | Daniel Johnson - Senior Frontend Engineer',
+			title: 'Contact',
 			description: 'Get in touch with Daniel Philip Johnson for project inquiries, collaborations, or questions about web development.',
 			keywords: ['contact developer', 'hire React developer', 'frontend developer contact', 'web development services'],
 			openGraph: {
-				title: 'Contact | Daniel Johnson - Senior Frontend Engineer',
+				title: 'Contact',
 				description: 'Get in touch with Daniel Philip Johnson for project inquiries, collaborations, or questions about web development.',
 				images: [{ url: OG_PATH.CONTACT }],
 				type: 'website',
 				url: `${SITE_URL}/contact`,
 			},
 		}, '/engineering/frontend-architecture': {
-			title: 'Frontend Architecture | Daniel Johnson',
+			title: 'Frontend Architecture',
 			description: 'Scalable frontend architecture patterns, design systems, component design, and platform thinking for production web applications at scale.',
 			keywords: [
 				'frontend architecture',
@@ -209,7 +209,7 @@ export function getPageSEO(pathname: string): SEOData {
 				url: `${SITE_URL}/engineering/frontend-architecture`,
 			},
 		}, '/engineering': {
-			title: 'Software Architecture, AI Systems & Frontend Architecture | Daniel Johnson',
+			title: 'Software Architecture, AI Systems & Frontend Architecture',
 			description: 'Engineering articles on software architecture, AI systems, AI security, frontend architecture, and distributed systems. Learn how modern production systems are designed.',
 			keywords: [
 				'software architecture',
@@ -233,11 +233,11 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/mcp': {
-			title: 'MCP Deep Dive | Daniel Johnson',
+			title: 'MCP Deep Dive',
 			description: 'A practical deep dive into Model Context Protocol (MCP): architecture, threat model, use cases, and expert concepts.',
 			keywords: ['mcp', 'model context protocol', 'ai tools', 'llm architecture', 'agent engineering'],
 			openGraph: {
-				title: 'MCP Deep Dive | Daniel Johnson',
+				title: 'MCP Deep Dive',
 				description: 'Model Context Protocol explained from a systems and product engineering perspective.',
 				images: [{ url: OG_PATH.HOME }],
 				type: 'website',
@@ -245,7 +245,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/zen': {
-			title: 'Zen of Software Engineering | Daniel Johnson',
+			title: 'Zen of Software Engineering',
 			description: 'A curated set of principles for calm software engineering: clarity, maintainability, and long-term system design.',
 			keywords: [
 				'zen of software engineering',
@@ -263,7 +263,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/zen/cultivate-systems-dont-rush-code': {
-			title: "Cultivate Systems, Don't Rush Code | Daniel Johnson",
+			title: "Cultivate Systems, Don't Rush Code",
 			description: 'Principle 1 of calm software engineering: how long-term cultivation, architectural pruning, and deliberate system design create software that ages well.',
 			keywords: [
 				'software architecture',
@@ -283,7 +283,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/zen/less-code-more-intention': {
-			title: 'Less Code. More Intention. | Daniel Johnson',
+			title: 'Less Code. More Intention.',
 			description: 'Principle 2 of calm software engineering: reduce cognitive load, avoid premature abstraction, and design intentional systems that scale.',
 			keywords: [
 				'less code more intention',
@@ -303,7 +303,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/zen/prune-systems-with-care': {
-			title: 'Prune Systems with Care | Daniel Johnson',
+			title: 'Prune Systems with Care',
 			description: 'Principle 3 of calm software engineering: reduce complexity through continuous refactoring, pruning abstractions, and deliberate maintenance.',
 			keywords: [
 				'prune systems with care',
@@ -323,7 +323,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/zen/understand-before-you-build': {
-			title: 'Understand Before You Build | Daniel Johnson',
+			title: 'Understand Before You Build',
 			description: 'Principle 4 of calm software engineering: clarify constraints and trade-offs before implementation to avoid fragile architecture.',
 			keywords: [
 				'understand before you build',
@@ -342,7 +342,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/zen/calm-software-builds-trust': {
-			title: 'Calm Software Builds Trust | Daniel Johnson',
+			title: 'Calm Software Builds Trust',
 			description: 'Principle 5 of calm software engineering: predictable behavior, resilient interfaces, and frontend architecture that builds user trust.',
 			keywords: [
 				'calm software builds trust',
@@ -362,7 +362,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/zen/design-for-the-long-term': {
-			title: 'Design for the Long Term | Daniel Johnson',
+			title: 'Design for the Long Term',
 			description: 'Principle 6 of calm software engineering: build systems that adapt across years through maintainable architecture and long-term design thinking.',
 			keywords: [
 				'design for the long term',
@@ -382,7 +382,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/tao': {
-			title: 'Tao of Software Engineering | Daniel Johnson',
+			title: 'Tao of Software Engineering',
 			description: 'Guiding principles for building software with clarity, intention, and resilience. Simplicity, modularity, and long-term thinking in software architecture.',
 			keywords: [
 				'software engineering principles',
@@ -403,11 +403,11 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/social': {
-			title: 'Daniel Philip Johnson | Links',
+			title: 'Links',
 			description: 'Connect with Daniel Philip Johnson - Senior Frontend Engineer. GitHub, LinkedIn, Bluesky, Instagram and more.',
 			keywords: ['Daniel Johnson links', 'developer social links', 'GitHub Daniel Johnson', 'LinkedIn Daniel Johnson', 'senior frontend engineer contact'],
 			openGraph: {
-				title: 'Daniel Philip Johnson | Links',
+				title: 'Links',
 				description: 'Connect with Daniel Philip Johnson - Senior Frontend Engineer.',
 				images: [{ url: OG_PATH.HOME }],
 				type: 'profile',
@@ -415,11 +415,11 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/now': {
-			title: 'Now | Daniel Philip Johnson',
+			title: 'Now',
 			description: 'What Daniel Philip Johnson is currently focused on — professional priorities, projects, reading, and routines.',
 			keywords: ['now page', 'developer now', 'what I am doing now', 'Daniel Johnson current focus', 'nownownow'],
 			openGraph: {
-				title: 'Now | Daniel Philip Johnson',
+				title: 'Now',
 				description: 'What I&apos;m currently focused on — professional priorities, projects, reading, and routines.',
 				images: [{ url: OG_PATH.HOME }],
 				type: 'profile',
@@ -427,11 +427,11 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/notes': {
-			title: 'Notes | Daniel Philip Johnson',
+			title: 'Notes',
 			description: 'Short, informal pieces on frontend architecture, engineering craft, and systems thinking.',
 			keywords: ['engineering notes', 'frontend architecture notes', 'systems thinking', 'technical notes', 'developer notes'],
 			openGraph: {
-				title: 'Notes | Daniel Philip Johnson',
+				title: 'Notes',
 				description: 'Short, informal notes on frontend architecture, engineering craft, and systems thinking.',
 				images: [{ url: OG_PATH.HOME }],
 				type: 'website',
@@ -439,11 +439,11 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/privacy': {
-			title: 'Privacy Policy | Daniel Philip Johnson',
+			title: 'Privacy Policy',
 			description: 'How the personal website of Daniel Philip Johnson handles data: no analytics, no tracking cookies, no ads. Cloudflare request logs and email correspondence only.',
 			keywords: ['privacy policy', 'data protection', 'no tracking', 'personal website privacy'],
 			openGraph: {
-				title: 'Privacy Policy | Daniel Philip Johnson',
+				title: 'Privacy Policy',
 				description: 'How this site handles data: no analytics, no tracking cookies, no ads.',
 				images: [{ url: OG_PATH.HOME }],
 				type: 'website',
@@ -451,7 +451,7 @@ export function getPageSEO(pathname: string): SEOData {
 			},
 		},
 		'/zen/clarity-scales-across-teams': {
-			title: 'Clarity Scales Across Teams | Daniel Johnson',
+			title: 'Clarity Scales Across Teams',
 			description: 'Principle 7 of calm software engineering: clear architecture and explicit boundaries help teams collaborate and scale without chaos.',
 			keywords: [
 				'clarity scales across teams',

@@ -5,7 +5,6 @@ import DeveloperJourney from "@/components/about/DeveloperJourney";
 import MissionStatement from "@/components/about/MissionStatement";
 import { FutureSection } from "@/components/about/FutureSection";
 import { ContactSection } from "@/components/about/ContactSection";
-import ContactCard from "@/components/ContactCard";
 import StructuredData from "../StructuredData";
 import { getAboutPageJsonLd } from "@/utils/jsonLd";
 
@@ -22,7 +21,6 @@ export default function AboutPage() {
 			<FocusAndTechnologies />
 			<FutureSection />
 			<ContactSection />
-			<ContactCard />
 		</main>
 	)
 }

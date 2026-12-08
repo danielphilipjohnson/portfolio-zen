@@ -5,11 +5,11 @@ import TagList from '@/components/ui/TagList';
 
 const FocusAndTechnologies = () => {
 	return (
-		<section className="py-16 bg-[var(--color-stone-50))]">
+		<section className="py-16 bg-[var(--color-stone-50)]">
 			<Container>
 				<div className="mb-12">
 					<div className="flex items-center mb-4">
-						<div className="w-8 h-px mr-3 bg-[var(--color-moss-500))]" />
+						<div className="w-8 h-px mr-3 bg-[var(--color-moss-500)]" />
 						<Text as='h2' variant="h4" weight="light" className="text-[var(--color-stone-900)]">
 							Current Focus
 						</Text>
@@ -19,7 +19,7 @@ const FocusAndTechnologies = () => {
 						{focusAreas.map((focus, index) => (
 							<div
 								key={index}
-								className="flex flex-col items-center p-6 border transition-transform hover:-translate-y-1 bg-[var(--color-white))] border-[var(--color-stone-200)]"
+								className="flex flex-col items-center p-6 border transition-transform hover:-translate-y-1 bg-[var(--color-white)] border-[var(--color-stone-200)]"
 							>
 								<span className="mb-3 text-3xl">{focus.icon}</span>
 								<span className="text-sm font-medium text-[var(--color-stone-700)]">

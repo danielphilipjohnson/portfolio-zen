@@ -29,7 +29,7 @@ const MissionStatement = () => {
 					</div>
 
 					<Blockquote
-						content="Mission-driven full-stack engineer crafting performant, scalable apps that blend design, function, and impact."
+						content="Senior Frontend Engineer crafting performant, scalable frontend systems that blend architecture, function, and user trust."
 						attribution="— Daniel Philip Johnson | Mission Statement"
 						borderColor="moss.500"
 					/>
@@ -42,7 +42,7 @@ const MissionStatement = () => {
 						variant="body"
 						className="pt-6 text-[var(--color-stone-800)]"
 					>
-						I’m a full-stack and frontend engineer who designs and builds scalable, modern web applications using technologies like React, Next.js, Node.js, and Tailwind. I’m passionate about architecture, performance, and developer experience—whether that’s leading frontend rebuilds, integrating AI-driven features, or implementing security-first DevOps workflows. I care deeply about writing maintainable code, improving team velocity, and building user experiences that are fast, intuitive, and reliable.
+						I&apos;m a Senior Frontend Engineer at Loan.co.uk who designs and builds scalable, modern web applications using React, Next.js, TypeScript, and Tailwind. I&apos;m passionate about frontend architecture, performance, and developer experience — whether that&apos;s migrating legacy apps to Next.js App Router, engineering deterministic state systems for mortgage journeys, or shipping AI-powered interfaces with streaming. I care deeply about writing maintainable code, improving team velocity, and building user experiences that are fast, accessible, and reliable.
 					</Text>
 
 					<div className="flex mt-8">

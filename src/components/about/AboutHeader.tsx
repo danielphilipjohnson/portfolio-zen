@@ -61,7 +61,7 @@ const About = () => {
 						<div className="flex flex-col md:flex-row md:justify-between md:items-end">
 							<div>
 								<Text as='h2' variant='h4' className="mb-2 text-[var(--color-moss-600)]">
-									Full-stack developer
+									Senior Frontend Engineer @ Loan.co.uk
 								</Text>
 
 								<Text as='p' variant='body-sm' className="mb-2 text-[var(--color-stone-800)]">
@@ -102,9 +102,9 @@ const About = () => {
 								</Text>
 						
 								<Text as='p' variant='body' className="text-[var(--color-stone-800)]">
-									My personal goal is to help others get their first programming job and work my way towards becoming a senior.
-									Like the art of bonsai cultivation, I believe in patience, precision, and mindful growth in both my personal
-									journey and in nurturing others along their paths.
+									With 7+ years of experience, I specialise in frontend architecture, performance, and high-trust fintech products.
+									Like the art of bonsai cultivation, I believe in patience, precision, and mindful growth — building
+									systems that are clear, reliable, and made to last.
 								</Text>
 							</div>
 

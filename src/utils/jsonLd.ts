@@ -137,7 +137,7 @@ export function getAboutPageJsonLd(): { "@context": "https://schema.org"; "@grap
 		"@id": `${SITE_URL}/about/#webpage`,
 		"url": `${SITE_URL}/about`,
 		"name": "About | Daniel Philip Johnson",
-		"description": "Learn more about Daniel Philip Johnson, a senior frontend engineer focused on React, Next.js, and modern web platforms.",
+		"description": "Learn more about Daniel Philip Johnson, a Senior Frontend Engineer at Loan.co.uk focused on React, Next.js, frontend architecture, and high-trust fintech products.",
 		"isPartOf": {
 			"@type": "WebSite",
 			"@id": WEBSITE_SCHEMA_ID
