@@ -26,7 +26,7 @@ const LatestBlogs = async () => {
 					</Link>
 				</div>
 
-				<div className="grid gap-6 md:grid-cols-2">
+				<div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
 					{latestPosts.map(post => (
 						<article key={post.id} className="flex flex-col h-full p-6 transition-colors bg-white border rounded-sm border-[var(--color-stone-200)] hover:border-[var(--color-moss-400)]">
 							<div className="flex items-center mb-4 text-xs uppercase tracking-wide text-[var(--color-stone-500)]">
