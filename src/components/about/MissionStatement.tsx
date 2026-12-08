@@ -29,7 +29,7 @@ const MissionStatement = () => {
 					</div>
 
 					<Blockquote
-						content="Senior Frontend Engineer crafting performant, scalable frontend systems that blend architecture, function, and user trust."
+						content="Senior Frontend Engineer & Frontend Architect crafting performant, scalable frontend systems that blend architecture, function, and user trust."
 						attribution="— Daniel Philip Johnson | Mission Statement"
 						borderColor="moss.500"
 					/>
@@ -42,7 +42,7 @@ const MissionStatement = () => {
 						variant="body"
 						className="pt-6 text-[var(--color-stone-800)]"
 					>
-						I&apos;m a Senior Frontend Engineer at Loan.co.uk who designs and builds scalable, modern web applications using React, Next.js, TypeScript, and Tailwind. I&apos;m passionate about frontend architecture, performance, and developer experience — whether that&apos;s migrating legacy apps to Next.js App Router, engineering deterministic state systems for mortgage journeys, or shipping AI-powered interfaces with streaming. I care deeply about writing maintainable code, improving team velocity, and building user experiences that are fast, accessible, and reliable.
+						I&apos;m a Senior Frontend Engineer & Frontend Architect at Loan.co.uk who designs and builds scalable, modern web applications using React, Next.js, TypeScript, and Tailwind. I&apos;m passionate about frontend architecture, performance, and developer experience — whether that&apos;s migrating legacy apps to Next.js App Router, engineering deterministic state systems for mortgage journeys, or shipping AI-powered interfaces with streaming. I care deeply about writing maintainable code, improving team velocity, and building user experiences that are fast, accessible, and reliable.
 					</Text>
 
 					<div className="flex mt-8">
@@ -53,9 +53,8 @@ const MissionStatement = () => {
 							variant="body-sm"
 							className="text-[var(--color-stone-800)]"
 						>
-							Each technology in my stack has been intentionally chosen, like branches in a
-							bonsai tree—pruned and shaped to create balanced, elegant solutions that serve
-							a specific purpose within the larger ecosystem.
+							Each technology in my stack has been intentionally chosen to serve
+							a specific purpose within the larger system.
 						</Text>
 					</div>
 				</div>

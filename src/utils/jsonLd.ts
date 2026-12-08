@@ -12,11 +12,12 @@ import type {
 	Blog,
 	SoftwareApplication,
 	CollectionPage,
+	ProfilePage,
 } from 'schema-dts';
 
 import { OG_IMAGE, SITE_URL } from '@/lib/constants';
 
-type SchemaOrgObject = Person | Organization | WebSite | WebPage | BreadcrumbList | ImageObject | SearchAction | EntryPoint | ListItem | BlogPosting | Blog | SoftwareApplication | CollectionPage;
+type SchemaOrgObject = Person | Organization | WebSite | WebPage | BreadcrumbList | ImageObject | SearchAction | EntryPoint | ListItem | BlogPosting | Blog | SoftwareApplication | CollectionPage | ProfilePage;
 
 export interface SchemaOrgGraphItem {
 	"@type": string;
@@ -92,14 +93,14 @@ export function getBaseSiteJsonLd(): { "@context": "https://schema.org"; "@graph
 			"contentUrl": localImageUrl,
 			"caption": "Daniel Philip Johnson"
 		},
-		"description": "Daniel Philip Johnson is a Senior Frontend Engineer who builds calm, maintainable frontend systems using React, Next.js, and TypeScript — focusing on performance, architecture, and high-trust fintech products.",
+		"description": "Daniel Philip Johnson is a Senior Frontend Engineer & Frontend Architect who builds calm, maintainable frontend systems using React, Next.js, and TypeScript — focusing on performance, architecture, and high-trust fintech products.",
 		"sameAs": [
 			SITE_URL,
 			"https://twitter.com/danielp_johnson",
 			"https://www.linkedin.com/in/daniel-philip-johnson/",
 			"https://github.com/danielphilipjohnson"
 		],
-		"jobTitle": "Senior Frontend Engineer",
+		"jobTitle": "Senior Frontend Engineer & Frontend Architect",
 		"worksFor": {
 			"@type": "Organization",
 			"@id": ORGANIZATION_SCHEMA_ID
@@ -110,8 +111,8 @@ export function getBaseSiteJsonLd(): { "@context": "https://schema.org"; "@graph
 		"@type": "WebSite",
 		"@id": WEBSITE_SCHEMA_ID,
 		"url": SITE_URL,
-		"name": "Daniel Philip Johnson — Senior Frontend Engineer",
-		"description": "Portfolio and engineering writing of Daniel Philip Johnson, a Senior Frontend Engineer specialising in frontend architecture, performance, and fintech.",
+		"name": "Daniel Philip Johnson — Senior Frontend Engineer & Frontend Architect",
+		"description": "Portfolio and engineering writing of Daniel Philip Johnson, a Senior Frontend Engineer & Frontend Architect specialising in frontend architecture, performance, and fintech.",
 		"publisher": {
 			"@type": "Organization",
 			"@id": ORGANIZATION_SCHEMA_ID
@@ -137,7 +138,7 @@ export function getAboutPageJsonLd(): { "@context": "https://schema.org"; "@grap
 		"@id": `${SITE_URL}/about/#webpage`,
 		"url": `${SITE_URL}/about`,
 		"name": "About | Daniel Philip Johnson",
-		"description": "Learn more about Daniel Philip Johnson, a Senior Frontend Engineer at Loan.co.uk focused on React, Next.js, frontend architecture, and high-trust fintech products.",
+		"description": "Learn more about Daniel Philip Johnson, a Senior Frontend Engineer & Frontend Architect at Loan.co.uk focused on React, Next.js, frontend architecture, and high-trust fintech products.",
 		"isPartOf": {
 			"@type": "WebSite",
 			"@id": WEBSITE_SCHEMA_ID
@@ -145,6 +146,23 @@ export function getAboutPageJsonLd(): { "@context": "https://schema.org"; "@grap
 		"about": {
 			"@type": "Person",
 			"@id": PERSON_SCHEMA_ID
+		},
+		"inLanguage": "en-GB"
+	};
+
+	const profilePageSchema: ProfilePage = {
+		"@type": "ProfilePage",
+		"@id": `${SITE_URL}/about/#profilepage`,
+		"url": `${SITE_URL}/about`,
+		"name": "Daniel Philip Johnson — Senior Frontend Engineer & Frontend Architect",
+		"description": "Professional profile of Daniel Philip Johnson: Senior Frontend Engineer & Frontend Architect at Loan.co.uk, based in Truro, Cornwall, UK.",
+		"mainEntity": {
+			"@type": "Person",
+			"@id": PERSON_SCHEMA_ID
+		},
+		"isPartOf": {
+			"@type": "WebSite",
+			"@id": WEBSITE_SCHEMA_ID
 		},
 		"inLanguage": "en-GB"
 	};
@@ -160,6 +178,7 @@ export function getAboutPageJsonLd(): { "@context": "https://schema.org"; "@grap
 	const graph: SchemaOrgObject[] = [
 		...baseJsonLd["@graph"],
 		aboutPageSchema,
+		profilePageSchema,
 		aboutBreadcrumb
 	];
 
@@ -177,8 +196,8 @@ export function getHomePageJsonLd(): { "@context": "https://schema.org"; "@graph
 		"@type": "WebPage",
 		"@id": `${SITE_URL}/#homepage`,
 		"url": SITE_URL,
-		"name": "Daniel Philip Johnson | Senior Frontend Engineer",
-		"description": "Portfolio of Daniel Philip Johnson, a Senior Frontend Engineer at Loan.co.uk specialising in React, Next.js, frontend architecture, and high-trust fintech products.",
+		"name": "Daniel Philip Johnson | Senior Frontend Engineer & Frontend Architect",
+		"description": "Portfolio of Daniel Philip Johnson, a Senior Frontend Engineer & Frontend Architect at Loan.co.uk specialising in React, Next.js, frontend architecture, and high-trust fintech products.",
 		"isPartOf": { 
 			"@type": "WebSite",
 			"@id": WEBSITE_SCHEMA_ID

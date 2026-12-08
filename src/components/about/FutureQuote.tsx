@@ -7,8 +7,7 @@ const SECTION_STYLES = {
 export const FutureQuote = () => (
 	<div className={SECTION_STYLES.quote}>
 		<Text variant="quote" className="text-[var(--color-stone-700)]">
-			&ldquo;The future, like a bonsai&apos;s growth, unfolds one careful day at a time. Every contribution,
-			every collaboration, shapes the direction of what will become.&rdquo;
+			&ldquo;Small, consistent contributions compound over time — in code, in people, and in the world around us.&rdquo;
 		</Text>
 	</div>
 );

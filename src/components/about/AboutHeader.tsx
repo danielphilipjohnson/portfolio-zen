@@ -1,11 +1,10 @@
 import Grid from '@/components/ui/Grid';
 import GridItem from '@/components/ui/GridItem';
-import Blockquote from '@/components/ui/Blockquote';
 import Container from '@/components/ui/Container';
-import { ABOUT_INFO, SKILL_CATEGORIES } from '@/data/about-intro';
+import Link from 'next/link';
+import { ABOUT_INFO } from '@/data/about-intro';
 import Text from '../ui/Text';
 import AboutInfoItem from './AboutInfoItem';
-import { SkillCategory } from './SkillCategory';
 import { Button } from '../ui/Button';
 
 const About = () => {
@@ -17,7 +16,7 @@ const About = () => {
 					<div className="absolute inset-0 z-0">
 						<img
 							src="/images/about-hero.png"
-							alt="Blog Hero"
+							alt="Daniel Philip Johnson — Senior Frontend Engineer & Frontend Architect, bonsai and zen-inspired workspace"
 							className="object-cover w-full h-full"
 						/>
 						<div className="absolute inset-0 bg-[var(--color-stone-900)] opacity-70" />
@@ -44,7 +43,7 @@ const About = () => {
 					<div className="absolute overflow-hidden border-4 rounded-full -top-16 left-8 border-[var(--color-moss-50)]">
 						<img
 							src="/images/profile.webp"
-							alt="Daniel Philip Johnson"
+							alt="Portrait of Daniel Philip Johnson, Senior Frontend Engineer & Frontend Architect at Loan.co.uk"
 							className="object-cover w-32 h-32"
 						/>
 					</div>
@@ -54,18 +53,18 @@ const About = () => {
 			<section className="pt-20 pb-16 bg-[var(--color-stone-50)]">
 				<Container>
 					<div className="pb-4 mb-8 border-b border-[var(--color-stone-200)]">
-						<Text as='h1' variant='h2' weight={'light'} className="mb-4 text-[var(--color-stone-800)]">
+						<Text as='h2' variant='h2' weight={'light'} className="mb-4 text-[var(--color-stone-800)]">
 							Daniel Philip Johnson
 						</Text>
 
 						<div className="flex flex-col md:flex-row md:justify-between md:items-end">
 							<div>
 								<Text as='h2' variant='h4' className="mb-2 text-[var(--color-moss-600)]">
-									Senior Frontend Engineer @ Loan.co.uk
+									Senior Frontend Engineer & Frontend Architect @ Loan.co.uk
 								</Text>
 
 								<Text as='p' variant='body-sm' className="mb-2 text-[var(--color-stone-800)]">
-									👨‍💻 I work remote 🏠 in Cornwall
+									👨‍💻 Senior Frontend Engineer & Frontend Architect — remote from Cornwall, UK 🏴󠁧󠁢󠁥󠁮󠁧󠁿
 								</Text>
 								
 							</div>
@@ -92,7 +91,7 @@ const About = () => {
 					</div>
 
 					<Grid cols={12} gap="lg" className="lg:grid-cols-12">
-						<GridItem span={12} className="lg:col-span-7">
+						<GridItem span={12} className="lg:col-span-12">
 							<div
 								className="p-6 mb-8 border-l-2 border-[var(--color-moss-500)] bg-[var(--color-moss-50)]"
 							>
@@ -102,9 +101,9 @@ const About = () => {
 								</Text>
 						
 								<Text as='p' variant='body' className="text-[var(--color-stone-800)]">
-									With 7+ years of experience, I specialise in frontend architecture, performance, and high-trust fintech products.
-									Like the art of bonsai cultivation, I believe in patience, precision, and mindful growth — building
-									systems that are clear, reliable, and made to last.
+									I got into Zen and Taoism through bonsai — shaping a tree over years with small, deliberate cuts rather than forcing it into shape. I apply the same idea to software: restraint over addition, steady improvement over big rewrites, and systems that stay healthy because you prune complexity regularly.{' '}
+									<Link href="/zen" className="font-medium text-[var(--color-moss-600)] hover:underline">The principles I write about</Link>{' '}
+									are just that applied to engineering — less code, clearer boundaries, architecture that earns trust over time.
 								</Text>
 							</div>
 
@@ -127,34 +126,12 @@ const About = () => {
 									My Linux Journey
 								</Text>
 
-								<div
-									className="p-6 border border-[var(--color-stone-200)] bg-white"
-								>
+								<div className="p-6 border border-[var(--color-stone-200)] bg-white">
 									<Text as='p' variant='body-sm' className="text-[var(--color-stone-800)]">
-										<span className="font-semibold">⚡ Fun fact:</span> I started programming with Basic on Commodore 64 (CBM 64) but never owned a PC until Windows Vista in 2008 😑. My desktop 🖥️ was Packard Bell iMedia x2414 with an enormous amount of RAM totalling 2GB. It did not take too long for me to consider my options and use Ubuntu 9.04 (Jaunty Jackalope). From there, I have used Linux ever since and yes, I use KDE for my GUI &quot;you know what they say old habits die hard.&quot;
+										<span className="font-semibold">⚡ From Windows to Linux:</span> When my first PC&apos;s Windows Vista install broke in 2009, I switched to Ubuntu and have used Linux with KDE ever since. It taught me to understand systems before reaching for tools — a habit that now shapes how I approach frontend architecture.
 									</Text>
 								</div>
 							</div>
-						</GridItem>
-
-						<GridItem span={12} className="lg:col-span-5">
-							<div className="mb-8">
-								<Text as='h3' variant='h5' weight={'light'} className="mb-4 text-[var(--color-stone-800)]">
-									Tools & Technologies
-								</Text>
-
-								<div className="p-6 border border-[var(--color-stone-200)] bg-white">
-									{SKILL_CATEGORIES.map((category) => (
-										<SkillCategory key={category.title} {...category} />
-									))}
-								</div>
-							</div>
-
-							<Blockquote
-								borderSize='sm'
-								content="Like a skilled bonsai artist shapes a tree with patience and purpose, I approach code with the same mindfulness—cultivating elegant solutions by carefully pruning away complexity."
-								attribution="— My Development Philosophy"
-							/>
 						</GridItem>
 					</Grid>
 				</Container>

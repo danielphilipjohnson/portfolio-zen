@@ -45,24 +45,24 @@ export interface SEOData {
 export function getPageSEO(pathname: string): SEOData {
 	const pages: Record<SeoPagePath, SEOData> = {
 		'/': {
-			title: 'Daniel Philip Johnson | Senior Frontend Engineer',
-			description: 'Senior Frontend Engineer at Loan.co.uk specialising in frontend architecture, performance, and high-trust fintech products. React, Next.js, TypeScript — 45% faster loads, 400+ CVEs reduced to 12.',
+			title: 'Daniel Philip Johnson | Senior Frontend Engineer & Frontend Architect',
+			description: 'Senior Frontend Engineer & Frontend Architect at Loan.co.uk specialising in frontend architecture, performance, and high-trust fintech products. React, Next.js, TypeScript — 45% faster loads, 400+ CVEs reduced to 12.',
 			keywords: ['senior frontend engineer', 'frontend architecture', 'React', 'Next.js', 'TypeScript', 'fintech', 'web performance', 'design systems', 'Loan.co.uk', 'mortgage lending'],
 			openGraph: {
-				title: 'Daniel Philip Johnson | Senior Frontend Engineer',
-				description: 'Senior Frontend Engineer at Loan.co.uk — frontend architecture, performance, and high-trust fintech products. React, Next.js, TypeScript.',
+				title: 'Daniel Philip Johnson | Senior Frontend Engineer & Frontend Architect',
+				description: 'Senior Frontend Engineer & Frontend Architect at Loan.co.uk — frontend architecture, performance, and high-trust fintech products. React, Next.js, TypeScript.',
 				images: [{ url: OG_PATH.HOME }],
 				type: 'website',
 				url: `${SITE_URL}`,
 			},
 		},
 		'/about': {
-			title: 'About | Senior Frontend Engineer',
-			description: 'Senior Frontend Engineer at Loan.co.uk with 7+ years building frontend architecture, performance systems, and high-trust fintech products. React, Next.js, TypeScript — 45% faster loads, 400+ CVEs reduced to 12.',
+			title: 'About | Senior Frontend Engineer & Frontend Architect',
+			description: 'Senior Frontend Engineer & Frontend Architect at Loan.co.uk with 7+ years building frontend architecture, performance systems, and high-trust fintech products. React, Next.js, TypeScript — 45% faster loads, 400+ CVEs reduced to 12.',
 			keywords: ['Daniel Philip Johnson', 'senior frontend engineer', 'Loan.co.uk', 'frontend architecture', 'React developer', 'fintech', 'web performance', 'Cornwall'],
 			openGraph: {
-				title: 'About Senior Frontend Engineer',
-				description: 'Senior Frontend Engineer at Loan.co.uk with 7+ years building frontend architecture and high-trust fintech products. React, Next.js, TypeScript.',
+				title: 'About Senior Frontend Engineer & Frontend Architect',
+				description: 'Senior Frontend Engineer & Frontend Architect at Loan.co.uk with 7+ years building frontend architecture and high-trust fintech products. React, Next.js, TypeScript.',
 				images: [{ url: OG_PATH.ABOUT }],
 				type: 'profile',
 				url: `${SITE_URL}/about`,
@@ -404,11 +404,11 @@ export function getPageSEO(pathname: string): SEOData {
 		},
 		'/social': {
 			title: 'Links',
-			description: 'Connect with Daniel Philip Johnson - Senior Frontend Engineer. GitHub, LinkedIn, Bluesky, Instagram and more.',
+			description: 'Connect with Daniel Philip Johnson - Senior Frontend Engineer & Frontend Architect. GitHub, LinkedIn, Bluesky, Instagram and more.',
 			keywords: ['Daniel Johnson links', 'developer social links', 'GitHub Daniel Johnson', 'LinkedIn Daniel Johnson', 'senior frontend engineer contact'],
 			openGraph: {
 				title: 'Links',
-				description: 'Connect with Daniel Philip Johnson - Senior Frontend Engineer.',
+				description: 'Connect with Daniel Philip Johnson - Senior Frontend Engineer & Frontend Architect.',
 				images: [{ url: OG_PATH.HOME }],
 				type: 'profile',
 				url: `${SITE_URL}/social`,
