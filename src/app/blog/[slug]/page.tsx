@@ -31,7 +31,7 @@ export async function generateMetadata(
 	const isoModifiedDate = parse(frontmatter.modifiedDate, 'dd/MM/yyyy', new Date());
 
 	return {
-		title: `${frontmatter.title} | Daniel Philip Johnson`,
+		title: `${frontmatter.title}`,
 		description: frontmatter.excerpt,
 		keywords: frontmatter.tags || [],
 		alternates: {

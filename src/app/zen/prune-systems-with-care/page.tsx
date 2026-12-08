@@ -12,14 +12,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: "Prune Systems with Care | Daniel Johnson",
+      title: "Prune Systems with Care",
       description: "Principle 3 of calm software engineering.",
       alternates: {
         canonical: canonicalUrl,
       },
       twitter: {
         card: "summary_large_image",
-        title: "Prune Systems with Care | Daniel Johnson",
+        title: "Prune Systems with Care",
         description: "Principle 3 of calm software engineering.",
         images: [fallbackImage],
       },

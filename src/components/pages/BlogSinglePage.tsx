@@ -158,7 +158,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 			},
 		},
 		components: {
-			h1: (props) => <Heading level={1} {...props} />,
+			h1: (props) => <Heading level={2} {...props} />,
 			h2: (props) => <Heading level={2} {...props} />,
 			h3: (props) => <Heading level={3} {...props} />,
 			h4: (props) => <Heading level={4} {...props} />,

@@ -12,14 +12,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: "MCP | Daniel Johnson",
+      title: "MCP",
       description: "Model Context Protocol deep dive page.",
       alternates: {
         canonical: canonicalUrl,
       },
       twitter: {
         card: "summary_large_image",
-        title: "MCP | Daniel Johnson",
+        title: "MCP",
         description: "Model Context Protocol deep dive page.",
         images: [fallbackImage],
       },

@@ -12,14 +12,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: "Calm Software Builds Trust | Daniel Johnson",
+      title: "Calm Software Builds Trust",
       description: "Principle 5 of calm software engineering.",
       alternates: {
         canonical: canonicalUrl,
       },
       twitter: {
         card: "summary_large_image",
-        title: "Calm Software Builds Trust | Daniel Johnson",
+        title: "Calm Software Builds Trust",
         description: "Principle 5 of calm software engineering.",
         images: [fallbackImage],
       },

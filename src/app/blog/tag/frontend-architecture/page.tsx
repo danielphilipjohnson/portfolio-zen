@@ -7,7 +7,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: 'Frontend Architecture | Daniel Johnson',
+      title: 'Frontend Architecture',
       description: 'Frontend system design, React architecture, and architectural patterns for production applications.',
     };
   }

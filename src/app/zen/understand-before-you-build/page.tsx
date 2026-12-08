@@ -12,14 +12,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: "Understand Before You Build | Daniel Johnson",
+      title: "Understand Before You Build",
       description: "Principle 4 of calm software engineering.",
       alternates: {
         canonical: canonicalUrl,
       },
       twitter: {
         card: "summary_large_image",
-        title: "Understand Before You Build | Daniel Johnson",
+        title: "Understand Before You Build",
         description: "Principle 4 of calm software engineering.",
         images: [fallbackImage],
       },

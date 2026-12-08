@@ -7,7 +7,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 	if (!seoData || !seoData.title) {
 		return {
-			title: 'Tao of Software Engineering | Daniel Johnson',
+			title: 'Tao of Software Engineering',
 			description: 'Guiding principles for building software with clarity, intention, and resilience.',
 		};
 	}

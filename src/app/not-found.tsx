@@ -1,4 +1,12 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+	title: "Page Not Found",
+	description: "This page does not exist. Return to the homepage or browse the blog.",
+	robots: { index: false, follow: true },
+	alternates: { canonical: "https://danielphilipjohnson.com/404" },
+};
 
 export default function NotFoundPage() {
 	return (

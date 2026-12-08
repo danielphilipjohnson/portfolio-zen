@@ -3,7 +3,7 @@ import MCPExtraContent from "@/components/mcp-extra-content";
 import { SITE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "MCP Deep Dive | Daniel Johnson",
+  title: "MCP Deep Dive",
   description:
     "Advanced technical reference for Model Context Protocol architecture, primitives, lifecycle, and implementation patterns.",
   alternates: {

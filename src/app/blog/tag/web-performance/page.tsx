@@ -7,7 +7,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: 'Web Performance | Daniel Johnson',
+      title: 'Web Performance',
       description: 'Frontend performance engineering: elimination, efficiency, and scheduling.',
     };
   }

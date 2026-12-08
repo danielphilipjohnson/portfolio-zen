@@ -7,7 +7,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: 'Fintech | Daniel Johnson',
+      title: 'Fintech',
       description: 'Fintech frontend engineering: architecture, performance, and reliability in financial products.',
     };
   }

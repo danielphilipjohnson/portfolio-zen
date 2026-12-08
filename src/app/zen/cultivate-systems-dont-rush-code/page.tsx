@@ -12,14 +12,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: "Cultivate Systems, Don't Rush Code | Daniel Johnson",
+      title: "Cultivate Systems, Don't Rush Code",
       description: "Principle 1 of calm software engineering.",
       alternates: {
         canonical: canonicalUrl,
       },
       twitter: {
         card: "summary_large_image",
-        title: "Cultivate Systems, Don't Rush Code | Daniel Johnson",
+        title: "Cultivate Systems, Don't Rush Code",
         description: "Principle 1 of calm software engineering.",
         images: [fallbackImage],
       },

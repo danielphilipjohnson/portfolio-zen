@@ -7,7 +7,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: 'Engineering Principles | Daniel Johnson',
+      title: 'Engineering Principles',
       description: 'Engineering principles for frontend performance, system design, and production software architecture.',
     };
   }

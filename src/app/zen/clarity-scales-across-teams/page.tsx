@@ -12,14 +12,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: "Clarity Scales Across Teams | Daniel Johnson",
+      title: "Clarity Scales Across Teams",
       description: "Principle 7 of calm software engineering.",
       alternates: {
         canonical: canonicalUrl,
       },
       twitter: {
         card: "summary_large_image",
-        title: "Clarity Scales Across Teams | Daniel Johnson",
+        title: "Clarity Scales Across Teams",
         description: "Principle 7 of calm software engineering.",
         images: [fallbackImage],
       },

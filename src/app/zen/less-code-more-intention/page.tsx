@@ -12,14 +12,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
   if (!seoData || !seoData.title) {
     return {
-      title: "Less Code. More Intention. | Daniel Johnson",
+      title: "Less Code. More Intention.",
       description: "Principle 2 of calm software engineering.",
       alternates: {
         canonical: canonicalUrl,
       },
       twitter: {
         card: "summary_large_image",
-        title: "Less Code. More Intention. | Daniel Johnson",
+        title: "Less Code. More Intention.",
         description: "Principle 2 of calm software engineering.",
         images: [fallbackImage],
       },
