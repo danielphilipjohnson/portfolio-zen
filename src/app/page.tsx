@@ -20,16 +20,29 @@ export async function generateMetadata(): Promise<Metadata> {
 		openGraph: seoData.openGraph ? {
 			title: seoData.openGraph.title || seoData.title,
 			description: seoData.openGraph.description || seoData.description,
-			images: seoData.openGraph.images,
+			images: seoData.openGraph.images?.map(img => ({
+				url: img.url,
+				width: 1200,
+				height: 630,
+				alt: seoData.openGraph.title || seoData.title,
+			})),
 			type: seoData.openGraph.type as 'website' | 'profile',
 			url: seoData.openGraph.url,
+			siteName: 'Daniel Philip Johnson',
+			locale: 'en_GB',
 		} : undefined,
+		twitter: {
+			card: 'summary_large_image',
+			title: seoData.openGraph?.title || seoData.title,
+			description: seoData.openGraph?.description || seoData.description,
+			images: seoData.openGraph?.images?.map(img => img.url),
+			creator: '@danielp_johnson',
+		},
 		alternates: {
 			canonical: SITE_URL,
 		},
 	};
 }
-
 
 
 export { default } from "@/components/pages/HomePage";

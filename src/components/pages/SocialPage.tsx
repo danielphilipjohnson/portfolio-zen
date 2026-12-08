@@ -11,7 +11,7 @@ export default function SocialPage() {
 						</svg>
 					</div>
 					<h1 className="text-3xl font-bold text-ink-900 dark:text-stone-50 mb-2">Daniel Philip Johnson</h1>
-					<p className="text-stone-600 dark:text-stone-400 text-lg">Full-stack Developer • Cornwall, UK</p>
+					<p className="text-stone-600 dark:text-stone-400 text-lg">Senior Frontend Engineer • Cornwall, UK</p>
 				</div>
 
 				<div className="space-y-4" role="list" aria-label="Social links">

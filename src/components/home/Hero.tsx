@@ -2,6 +2,13 @@ import Text from "@/components/ui/Text"
 import Container from '@/components/ui/Container';
 import { LinkButton } from '@/components/ui/LinkButton';
 
+const metrics = [
+	{ value: "45%", label: "faster app load" },
+	{ value: "75%", label: "less UI inconsistency" },
+	{ value: "400 to 12", label: "CVEs reduced" },
+	{ value: "WCAG 2.1 AA", label: "design system" },
+];
+
 const Hero = () => {
 	return (
 		<section className="relative py-32 overflow-hidden bg-[color:var(--color-stone-50)] md:py-24">
@@ -53,25 +60,44 @@ const Hero = () => {
 							weight="extralight"
 							className="mb-6 tracking-wide text-[color:var(--color-moss-700)]"
 						>
-							Frontend architecture for complex, high-trust products.
+							I turn frontend complexity into fast, reliable systems that users trust.
 						</Text>
 
 						<Text
 							variant="body"
 							weight="light"
-							className="max-w-lg text-[color:var(--color-stone-800)]"
+							className="max-w-lg mb-8 text-[color:var(--color-stone-800)]"
 						>
-							I help teams turn frontend complexity into clear, maintainable systems — improving performance, reliability, developer experience, and delivery confidence across fintech and e-commerce.
+							At Loan.co.uk I migrated a legacy React app to Next.js App Router, built a deterministic task engine for mortgage journeys, and shipped an AI-powered chat with streaming — cutting load times by 45% and reducing security vulnerabilities from 400+ to 12.
 						</Text>
 
+						<div className="grid grid-cols-2 gap-4 mb-8 sm:grid-cols-4">
+							{metrics.map((m) => (
+								<div key={m.label} className="px-3 py-2 border rounded-sm border-[color:var(--color-stone-200)] bg-white/60">
+									<Text as="div" variant="h4" weight="medium" className="text-[color:var(--color-moss-700)]">
+										{m.value}
+									</Text>
+									<Text as="div" variant="caption" weight="light" className="text-[color:var(--color-stone-600)]">
+										{m.label}
+									</Text>
+								</div>
+							))}
+						</div>
 
-						<div className="mt-8">
+						<div className="flex flex-wrap gap-4">
 							<LinkButton
 								href="/projects"
 								variant="primary"
 								size="lg"
 							>
 								View Collections
+							</LinkButton>
+							<LinkButton
+								href="/contact"
+								variant="secondary"
+								size="lg"
+							>
+								Get in touch
 							</LinkButton>
 						</div>
 					</div>

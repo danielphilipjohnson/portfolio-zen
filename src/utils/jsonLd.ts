@@ -92,14 +92,14 @@ export function getBaseSiteJsonLd(): { "@context": "https://schema.org"; "@graph
 			"contentUrl": localImageUrl,
 			"caption": "Daniel Philip Johnson"
 		},
-		"description": "Daniel Philip Johnson is a full-stack developer who blends thoughtful design with scalable code. He builds calm, maintainable systems using React and modern frameworks, focusing on clarity, simplicity, and long-term value.",
+		"description": "Daniel Philip Johnson is a Senior Frontend Engineer who builds calm, maintainable frontend systems using React, Next.js, and TypeScript — focusing on performance, architecture, and high-trust fintech products.",
 		"sameAs": [
 			SITE_URL,
 			"https://twitter.com/danielp_johnson",
 			"https://www.linkedin.com/in/daniel-philip-johnson/",
 			"https://github.com/danielphilipjohnson"
 		],
-		"jobTitle": "Full-Stack Developer",
+		"jobTitle": "Senior Frontend Engineer",
 		"worksFor": {
 			"@type": "Organization",
 			"@id": ORGANIZATION_SCHEMA_ID
@@ -110,8 +110,8 @@ export function getBaseSiteJsonLd(): { "@context": "https://schema.org"; "@graph
 		"@type": "WebSite",
 		"@id": WEBSITE_SCHEMA_ID,
 		"url": SITE_URL,
-		"name": "Daniel Philip Johnson - Portfolio & Blog",
-		"description": "Portfolio and blog of Daniel Philip Johnson, a full-stack web developer.",
+		"name": "Daniel Philip Johnson — Senior Frontend Engineer",
+		"description": "Portfolio and engineering writing of Daniel Philip Johnson, a Senior Frontend Engineer specialising in frontend architecture, performance, and fintech.",
 		"publisher": {
 			"@type": "Organization",
 			"@id": ORGANIZATION_SCHEMA_ID
@@ -137,7 +137,7 @@ export function getAboutPageJsonLd(): { "@context": "https://schema.org"; "@grap
 		"@id": `${SITE_URL}/about/#webpage`,
 		"url": `${SITE_URL}/about`,
 		"name": "About | Daniel Philip Johnson",
-		"description": "Learn more about Daniel Philip Johnson, a full-stack developer focused on React, Next.js, and modern web platforms.",
+		"description": "Learn more about Daniel Philip Johnson, a senior frontend engineer focused on React, Next.js, and modern web platforms.",
 		"isPartOf": {
 			"@type": "WebSite",
 			"@id": WEBSITE_SCHEMA_ID
@@ -177,8 +177,8 @@ export function getHomePageJsonLd(): { "@context": "https://schema.org"; "@graph
 		"@type": "WebPage",
 		"@id": `${SITE_URL}/#homepage`,
 		"url": SITE_URL,
-		"name": "Daniel Philip Johnson | Full-Stack Developer - Home",
-		"description": "Welcome to the portfolio of Daniel Philip Johnson, a full-stack developer specializing in React, Next.js, and modern web technologies.",
+		"name": "Daniel Philip Johnson | Senior Frontend Engineer",
+		"description": "Portfolio of Daniel Philip Johnson, a Senior Frontend Engineer at Loan.co.uk specialising in React, Next.js, frontend architecture, and high-trust fintech products.",
 		"isPartOf": { 
 			"@type": "WebSite",
 			"@id": WEBSITE_SCHEMA_ID

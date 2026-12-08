@@ -1,6 +1,6 @@
 # Daniel Philip Johnson
 
-> Full-stack developer specialising in frontend architecture, web performance and calm, maintainable systems. This file is a markdown index of the site for AI agents.
+> Senior Frontend Engineer specialising in frontend architecture, web performance and calm, maintainable systems. Currently at Loan.co.uk. This file is a markdown index of the site for AI agents.
 
 ## Pages
 

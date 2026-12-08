@@ -42,7 +42,7 @@ const SECTIONS: Section[] = [
 	{
 		heading: "Overview",
 		paragraphs: [
-			"This is the personal website of Daniel Philip Johnson, a full-stack developer based in Truro, Cornwall, United Kingdom. The site publishes my portfolio, engineering articles, notes, and contact details. It is a static website: pages are pre-built HTML files served through Cloudflare. There are no user accounts, no comment systems, and no server-side application processing your data.",
+			"This is the personal website of Daniel Philip Johnson, a senior frontend engineer based in Truro, Cornwall, United Kingdom. The site publishes my portfolio, engineering articles, notes, and contact details. It is a static website: pages are pre-built HTML files served through Cloudflare. There are no user accounts, no comment systems, and no server-side application processing your data.",
 		],
 	},
 	{
