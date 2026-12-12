@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# portfolio-zen
 
-## Getting Started
+Source for [danielphilipjohnson.com](https://danielphilipjohnson.com), my personal site and writing on frontend architecture, web performance and AI-assisted engineering.
 
-First, run the development server:
+Built as a calm, fast, accessible site that explains itself. It is also a working case study in how I build: server components by default, small client islands where interaction earns it, and content that stays readable by people and machines alike.
+
+## Highlights
+
+- **Next.js 15 App Router** with React 19, TypeScript and Tailwind CSS v4
+- **MDX writing pipeline** for blog posts, notes and engineering pages, with generated sitemap and markdown versions of pages for AI agents and other machine readers
+- **Design system in the repo**: Radix primitives, class-variance-authority variants, Storybook for component work
+- **SEO and entity consistency**: structured data with schema-dts, canonical metadata, one consistent identity across site, LinkedIn and GitHub
+- **Performance and accessibility as defaults**, not afterthoughts: semantic HTML, keyboard friendly components, minimal client JavaScript
+
+## Start here
+
+- Live site: https://danielphilipjohnson.com
+- Writing: https://danielphilipjohnson.com/blog
+- Three posts that sum up the direction:
+  - [The Era of AI Won't Reward Better Prompts, It'll Reward Better Judgement](https://danielphilipjohnson.com/blog/the-era-of-ai-wont-reward-better-prompts-ill-reward-better-judgement)
+  - [Pagination Is a Frontend System Design Problem](https://danielphilipjohnson.com/blog/pagination-is-a-frontend-system-design-problem)
+  - [Secure AI System Design: LLM Prompt Injection](https://danielphilipjohnson.com/blog/secure-ai-system-design-llm-prompt-injection)
+
+## Run it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Storybook for components:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run storybook
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## About the author
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Daniel Philip Johnson, senior frontend engineer moving into AI engineering, based in Truro, Cornwall, UK.
+[GitHub profile](https://github.com/danielphilipjohnson) · [LinkedIn](https://www.linkedin.com/in/daniel-philip-johnson/)
